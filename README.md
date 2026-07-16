@@ -5,6 +5,8 @@
 [![OSINT](https://img.shields.io/badge/Field-OSINT-purple.svg?style=for-the-badge)](https://en.wikipedia.org/wiki/Open-source_intelligence)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20WSL%20%7C%20Windows-orange.svg?style=for-the-badge&logo=linux)](https://www.kali.org/)
 
+[![Watch the video](https://img.youtube.com/vi/ZxRGlch9cGU/mqdefault.jpg)](https://youtu.be/ZxRGlch9cGU)
+
 > **"Extracting delicate footprints cleanly from the deepest layers of the surface web—without shattering the environment."**
 
 Just like the legendary Minecraft enchantment cleanly extracts fragile blocks without breaking them, `SilkTouch` is an optimized, lightweight command-line intelligence framework. It is engineered to smoothly audit, sweep, and harvest a target's digital footprint across hundreds of social networks, forums, public code repositories, and web applications simultaneously.
