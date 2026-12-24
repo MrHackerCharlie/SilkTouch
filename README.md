@@ -33,5 +33,5 @@ Traditional username enumeration scripts spawn hundreds of isolated, heavy netwo
 ### 1. Clone the Realm Architecture
 Bring the core codebase into your local development environment:
 ```bash
-git clone [https://github.com/Y/SilkTouch.git](https://github.com/MrHackerCharlie/SilkTouch.git)
+git clone https://github.com/MrHackerCharlie/SilkTouch.git
 cd SilkTouch
